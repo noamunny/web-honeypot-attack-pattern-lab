@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /backup.zip
+Disallow: /.env
+Disallow: /api/v1/users
+Disallow: /.git/config
+Disallow: /server-status

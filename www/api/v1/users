@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "count": 2,
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "role": "administrator"
+    },
+    {
+      "id": 2,
+      "username": "backup",
+      "role": "service"
+    }
+  ]
+}
