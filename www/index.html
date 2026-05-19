@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Admin Portal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111827;
+      color: #e5e7eb;
+    }
+
+    .box {
+      width: 360px;
+      margin: 100px auto;
+      padding: 28px;
+      background: #1f2937;
+      border: 1px solid #374151;
+      border-radius: 8px;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 24px;
+    }
+
+    label {
+      display: block;
+      margin-top: 16px;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      background: #0f172a;
+      border: 1px solid #475569;
+      color: #e5e7eb;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 22px;
+      padding: 10px;
+      background: #2563eb;
+      border: none;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Admin Portal</h1>
+    <p>Authorized access only.</p>
+
+    <form method="POST" action="/login">
+      <label>Username</label>
+      <input name="username" autocomplete="off">
+
+      <label>Password</label>
+      <input name="password" type="password" autocomplete="off">
+
+      <button type="submit">Sign in</button>
+    </form>
+
+    <div class="footer">
+      System version 2.3.1<br>
+      Maintenance window: Sunday 02:00-03:00
+    </div>
+  </div>
+</body>
+</html>
