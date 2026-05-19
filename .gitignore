@@ -1,0 +1,9 @@
+honeypot-project-context*
+SCRATCH*
+*RECOVERED*
+*.swp
+*~
+known_hosts
+authorized_keys
+id_*
+*.key
